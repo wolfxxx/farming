@@ -4,14 +4,19 @@ A cozy 3D farming and life game that runs in the browser, built with Three.js.
 
 Grow crops through four seasons, raise hens and cows, fish the pond and the woods stream, explore a themed mine, cook, befriend six villagers through heart scenes, take part in seasonal festivals, and restore the valley with community projects.
 
+## Play online
+
+**https://wolfxxx.github.io/farming/** — works in Chrome or Edge, no install needed.
+
 ## Play locally
 
 Requires [Node.js](https://nodejs.org/).
 
 ```bash
-npm install
 node server.js
 ```
+
+(Three.js loads from a CDN; `npm install` is only needed if you want a local copy.)
 
 Then open http://localhost:8080 in Chrome or Edge.
 
