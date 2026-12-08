@@ -1,0 +1,51 @@
+// Later heart scenes (6, 8, 10 hearts). Same format as scenes.js. {name} = the farmer's name.
+export const SCENES_LATE = {
+  hazel: {
+    6: { lines: ["{name}! Quick — help me with this crate before it rains.", "…Phew. Thank you. Honestly, half the valley's seed comes through this little stall.", "Sometimes I wonder if Grandma ever got tired. She never said."],
+      choice: { q: 'Hazel sits on the crate, catching her breath.', opts: [["You should take a day off.", "A day off? Ha! …Maybe. If you mind the stall.", 60], ["She'd be proud of you.", "…You always know what to say, don't you.", 70]] }, gift: ['qsprinkler', 1] },
+    8: { lines: ["I closed early. Don't tell anyone.", "I wanted to show you something — Grandma's notebook. The last page.", "\"Plant something for someone you love.\" That's all it says.", "I planted these for you. Sunflowers. They'll be ready next summer."],
+      choice: { q: 'The pressed sunflower between the pages is still golden.', opts: [["I'll plant some for you too.", "Then we'll have a whole field of them.", 80], ["That's beautiful, Hazel.", "It is. So are you — er, the sunflowers. The sunflowers are.", 70]] }, gift: ['seed_sunflower', 10] },
+    10: { lines: ["Everyone keeps asking why the stall's been so busy.", "I tell them it's the new farmer. Best produce in the valley.", "But really… it's just nice having you around, {name}.", "I made you a sign. For your farm gate. Read it."],
+      choice: { q: 'It reads: "Hazel\'s Best Friend Lives Here."', opts: [["Hanging it up today.", "Good! Then everyone will know.", 100], ["You're mine, too.", "Hehe. Best friends. Official. In writing.", 100]] }, gold: 2000 },
+  },
+  tobias: {
+    6: { lines: ["Storm's coming. You can feel it in the water.", "Marta used to say I knew the pond better than I knew people.", "She wasn't wrong. But I'm learning. Slowly."],
+      choice: { q: 'Tobias offers you his spare rod.', opts: [["Teach me your secrets.", "Hah. Patience. That's the only secret. Here — watch the float.", 70], ["You know people fine.", "…I know you, anyway.", 60]] }, xp: ['fishing', 250] },
+    8: { lines: ["Found this in the shed. Marta's old tackle box.", "Forty years I couldn't open it.", "…There's a note inside. 'For whoever makes you laugh again.' Hmph.", "Guess that's you, kid."],
+      choice: { q: 'The tackle box is full of hand-tied flies, bright as jewels.', opts: [["I'll take good care of it.", "I know you will.", 90], ["She sounds wonderful.", "She was. She'd have liked you. Too much, probably.", 80]] }, gift: ['koi', 1] },
+    10: { lines: ["Sit. No — the good spot. Marta's spot.", "I never let anyone sit there. Not in forty years.", "…Feels right, though. You belong here. Hollowbrook's lucky to have you.", "So am I."],
+      choice: { q: 'The sun sets gold over the still pond.', opts: [["Same time tomorrow, old friend.", "Heh. Don't be late. The fish won't wait.", 100], ["(Sit quietly together.)", "…Yeah. This is good.", 100]] }, energy: 30 },
+  },
+  mira: {
+    6: { lines: ["I'm building something big. A bridge, for the woods. Need a second pair of hands.", "Hold this. No — the other end. Yes. Perfect.", "…You're actually not terrible at this."],
+      choice: { q: 'Mira grins, sawdust in her hair.', opts: [["High praise, coming from you.", "The highest. Don't let it go to your head.", 70], ["We make a good crew.", "We do. Weird. I usually work alone.", 60]] }, gift: ['copper', 10] },
+    8: { lines: ["My dad was a smith in the city. Said I'd never make it out here.", "Said nobody needs a blacksmith in a farming village.", "Then you came along and broke every tool you own. Twice.", "So — thanks, I guess. For proving him wrong."],
+      choice: { q: 'Mira is quiet for a moment, staring into the forge.', opts: [["You're the best smith I know.", "I'm the only smith you know. …But thanks.", 80], ["He'd be proud.", "…Maybe. Doesn't matter. I'm proud. That's enough.", 90]] }, gift: ['ruby', 1] },
+    10: { lines: ["Close your eyes. Hold out your hands.", "…Okay, open.", "Gold-trimmed. Balanced. Your initials on the handle. Took me a month.", "Best thing I've ever made. Figured it should go to my best friend."],
+      choice: { q: 'The new tool gleams in the forge light.', opts: [["I'll treasure it forever.", "You'd better. No breaking this one.", 100], ["Mira… thank you.", "Yeah, yeah. Don't get mushy on me. …Okay, maybe a little.", 100]] }, gold: 1500 },
+  },
+  pip: {
+    6: { lines: ["{name}! I'm writing a BOOK!", "It's about a farmer who fights a dragon. The farmer is you.", "The dragon is also you, but evil. It's complicated."],
+      choice: { q: 'Pip shows you three pages of crayon.', opts: [["Who wins?", "The GOOD you, obviously! With a hoe!", 70], ["Can I be the dragon?", "YES. You'd be the best dragon.", 70]] }, gift: ['amethyst', 1] },
+    8: { lines: ["Mum says I can't go in the mine because it's dangerous.", "But you go in the mine. Are you scared?", "…I'd be scared. But I'd go anyway, if you were there."],
+      choice: { q: 'Pip looks up at you, very seriously.', opts: [["Being brave means going anyway.", "Then I'm gonna be the bravest. Like you.", 90], ["I'll show you the entrance someday.", "PROMISE?! Pinky promise!", 80]] }, gift: ['quartz', 3] },
+    10: { lines: ["I made you a medal!", "It says 'Best Grown-Up'. I spelled grown-up right this time.", "You're like a big sister and a big brother and a superhero all at once.", "Okay that's all. Bye! …Wait, one hug first."],
+      choice: { q: 'The medal is a bottle cap on a string. It is perfect.', opts: [["I'll wear it every day.", "EVERY day?! Even in the shower?!", 100], ["(Hug Pip.)", "…Best day EVER. Again.", 100]] }, energy: 30 },
+  },
+  june: {
+    6: { lines: ["Dear, would you walk with me? My knees aren't what they were.", "Odell and I used to walk this path every evening. Counting fireflies.", "I've stopped counting since. It felt silly alone."],
+      choice: { q: 'A firefly blinks beside June.', opts: [["One.", "…Two. Oh, there's three! Ha!", 70], ["Let's count them together.", "I'd like that very much, dear.", 80]] }, restore: 50 },
+    8: { lines: ["I've been mayor for thirty years. I'm tired, dear.", "Someday someone will need to look after this valley.", "I can't think of anyone I'd trust more than you."],
+      choice: { q: 'June squeezes your hand.', opts: [["I'll always look after Hollowbrook.", "I know you will. You already do.", 90], ["You're not going anywhere!", "Ha! Not yet, dear. Not yet.", 80]] }, gold: 1000 },
+    10: { lines: ["The town has a gift for you.", "Every villager signed it. Even Tobias — though it took three days to find a pen he liked.", "\"Hollowbrook's heart.\" That's what they wrote. That's what you are."],
+      choice: { q: 'The scroll is covered in signatures and little drawings.', opts: [["This is my home now.", "It always was, dear. You just found your way back.", 100], ["Thank you, everyone.", "Thank YOU, dear. For everything.", 100]] }, gift: ['qsprinkler', 2] },
+  },
+  felix: {
+    6: { lines: ["I wrote the whole song. The one about Hollowbrook.", "It's got a verse for everyone. Hazel's laugh. Tobias's hat. Pip's frogs.", "And a whole chorus about a farmer who changed everything."],
+      choice: { q: 'Felix plays the chorus softly.', opts: [["Sing it at the next festival!", "In front of everyone? …Okay. For you.", 70], ["You've got me blushing.", "Ha! Mission accomplished.", 60]] }, gift: ['melon', 2] },
+    8: { lines: ["Got a letter. A big music hall in the city wants me for a season.", "It's everything I ever wanted. Lights, crowds, the works.", "…So why does it feel like leaving home?"],
+      choice: { q: 'Felix turns the letter over and over.', opts: [["Go — and come back.", "Come back… yeah. I could do that. I WILL do that.", 90], ["Home is where your heart is.", "Then it's here. Definitely here.", 90]] }, gold: 800 },
+    10: { lines: ["I turned it down. The city.", "Don't look at me like that! It was easy, actually.", "The best audience I ever had is right here. One farmer, one pond, a thousand fireflies.", "This one's for you. Always has been."],
+      choice: { q: 'Felix plays a melody you will remember for the rest of your life.', opts: [["Play it again.", "As many times as you want, friend.", 100], ["(Listen until the stars come out.)", "…Best show I ever played.", 100]] }, energy: 30 },
+  },
+};

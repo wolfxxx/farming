@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hollowbrook Farm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Lilita+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/style.css">
+  <script type="importmap">
+    { "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }
+  </script>
+</head>
+<body>
+  <div id="game"></div>
+  <div id="floats"></div>
+  <div id="hud"></div>
+  <div id="daycard"></div>
+  <div id="modal"></div>
+  <div id="fade"></div>
+
+  <div id="title">
+    <div class="title-bg"></div>
+    <div class="title-inner">
+      <div class="logo">
+        <div class="logo-main">Hollowbrook</div>
+        <div class="logo-sub">~ a cozy farming life ~</div>
+      </div>
+      <div class="title-buttons">
+        <button class="btn big" id="btn-continue">Continue</button>
+        <button class="btn big" id="btn-new">New Farm</button>
+        <button class="btn alt" id="btn-settings">⚙ Settings</button>
+      </div>
+      <div class="title-foot">WASD to move · Click to use tools · Right-click to interact</div>
+      <div id="title-confirm" class="panel paper"><div>Start a brand-new farm? Your current save will be overwritten.</div><div class="row"><button class="btn" id="tc-yes">Start fresh</button><button class="btn alt" id="tc-no">Keep my farm</button></div></div>
+    </div>
+  </div>
+
+  <div id="loading">
+    <div class="load-box">
+      <div class="logo-main small">Hollowbrook</div>
+      <div class="load-track"><div id="load-bar"></div></div>
+      <div id="load-text">Tilling the soil…</div>
+    </div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
